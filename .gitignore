@@ -5,3 +5,10 @@ dos_tb
 
 # 中间数据文件（可选：如果想让别人直接跑图可以删掉下面两行，但通常建议用代码重新生成）
 *.csv
+sim
+a.out
+dos_tb
+*.exe
+*.out
+*.o
+phonon_dispersion.csv
